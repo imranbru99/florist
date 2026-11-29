@@ -250,5 +250,7 @@ Staff: design updates and delivery status."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
